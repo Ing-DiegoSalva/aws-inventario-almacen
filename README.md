@@ -2,7 +2,6 @@
 
 Proyecto integrador del curso **Desarrollo de Soluciones Cloud Básico** (ISIL, NRC 4530, Grupo 03, Evaluación Integral 2026-20). Es una aplicación CRUD de inventario desplegada en AWS (región `us-east-1`), con almacenamiento privado de archivos, mensajería asíncrona, auditoría, notificaciones y monitoreo.
 
-> Trabajo grupal de 4 integrantes. En este repositorio documento la arquitectura y mi parte del trabajo.
 
 ## Mi aporte
 
